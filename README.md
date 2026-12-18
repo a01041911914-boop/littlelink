@@ -9,7 +9,7 @@
 
 ## 페이지
 
-- 배포 주소: https://a01041911914-boop.github.io/homekeyman/
+- 배포 주소: https://a01041911914-boop.github.io/littlelink/
 
 ## 구성
 
